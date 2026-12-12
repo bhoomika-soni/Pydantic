@@ -21,3 +21,4 @@ Patient_dict = {'name': "blah", 'gender':'female', 'age': 21, 'address':address1
 Patient1 = Patient(**Patient_dict)
 
 print(Patient1)
+
